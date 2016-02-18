@@ -8,6 +8,5 @@ ewfewfwefwewe
 
 - wefwe
 
-[GitHub](https://github.com/)
+[GitHub](https://github.com/TinoTano/Test/wiki/Page-2)
 
-[[my internal link|internal-ref]]
